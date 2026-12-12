@@ -1,0 +1,17 @@
+{
+  "nodes": 9,
+  "edges": 8,
+  "peak_memory_mb": 0.014,
+  "modes": [
+    {
+      "mode": "vector_only",
+      "recall_at_2": 1.0,
+      "avg_latency_ms": 0.376
+    },
+    {
+      "mode": "graph_hybrid",
+      "recall_at_2": 1.0,
+      "avg_latency_ms": 0.424
+    }
+  ]
+}
